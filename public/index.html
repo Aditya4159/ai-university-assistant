@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI University Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">AI</div>
+      <div>
+        <h1>University Assistant</h1>
+        <p>Your smart student companion</p>
+      </div>
+      <span class="status">Online</span>
+    </header>
+
+    <section id="chat" class="chat">
+      <div class="message assistant">
+        Hi! I'm your AI University Assistant.
+        Ask me about exams, assignments, or reminders.
+      </div>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Ask something..."
+        autocomplete="off"
+        required
+      >
+      <button id="send-button" type="submit">Send</button>
+    </form>
+    
+
+    <p class="note">
+      Demo mode: exam dates and assignments are sample data.
+    </p>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

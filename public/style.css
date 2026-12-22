@@ -1,0 +1,153 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #eef3f6;
+  color: #183044;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 720px;
+  height: min(760px, 90vh);
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d8e2e8;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px #18304412;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: #123b52;
+  color: white;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #35b8a0;
+  font-weight: bold;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.header p {
+  margin: 5px 0 0;
+  color: #d4e4eb;
+  font-size: 13px;
+}
+
+.status {
+  margin-left: auto;
+  color: #9ce9d6;
+  font-size: 12px;
+}
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 12px 15px;
+  border-radius: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.assistant {
+  align-self: flex-start;
+  background: #eaf1f5;
+}
+
+.user {
+  align-self: flex-end;
+  background: #d8f4ed;
+}
+
+.approval {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #087f70;
+  color: white;
+  cursor: pointer;
+}
+
+.composer {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  border-top: 1px solid #e2e9ed;
+}
+
+.composer input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cad8df;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.composer button {
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #123b52;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.note {
+  margin: 0;
+  padding: 0 15px 12px;
+  color: #687b87;
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 0;
+  }
+
+  .app {
+    height: 100vh;
+    border-radius: 0;
+  }
+}
+
